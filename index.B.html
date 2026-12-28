@@ -19,7 +19,7 @@ h1{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--rose);font-s
 .card{background:#fff;border:1px solid var(--line);border-radius:28px;padding:clamp(22px,5vw,44px);margin:24px auto;box-shadow:0 12px 35px #8c4d5a0b;position:relative;overflow:hidden}
 .card:before{content:"";position:absolute;inset:7px;border:1px solid #e8c995;border-radius:22px;pointer-events:none}
 .card>*{position:relative}
-h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--rose);font-size:clamp(23px,4vw,32px);font-weight:500;text-align:center;line-height:1.5;margin:4px 0 18px}
+h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--rose);font-size:clamp(23px,4vw,32px);font-weight:500;text-align:center;line-height:1.5;margin:4px 0 18px;text-wrap:balance}
 .sub{text-align:center;color:var(--gold);letter-spacing:.2em;font:12px Georgia,serif;margin:0 0 8px}
 .center{text-align:center}
 .offer{background:radial-gradient(circle at 50% 5%,#fffdf4,#fff2f4 75%);border:1.5px solid #d8b56e;padding:30px 18px 28px;margin-top:24px}
@@ -70,6 +70,10 @@ h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--rose);font-s
  .product strong{font-size:14px}
  .product p{font-size:11px}
  .offer{padding:28px 12px 22px}
+ .offer h2{font-size:clamp(20px,5.2vw,25px);line-height:1.55}
+ .offer h2 .keep-together{display:inline-block;white-space:nowrap}
+ .time-line{font-size:14px;line-height:1.7}
+ .time-line .time-label{white-space:nowrap;display:inline-block}
  .ribbon{font-size:12px;padding:7px 13px;max-width:100%;white-space:normal}
  .trial strong{font-size:clamp(60px,18vw,82px)}
  .cta{width:min(100%,360px);padding:14px 12px;font-size:15px}
@@ -91,7 +95,7 @@ h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--rose);font-s
 <section class="card offer">
  <p class="sub">A SPECIAL PRIVILEGE FOR YOU</p>
  <div class="center"><span class="ribbon">✧ Ms’Smile Club 会員優待 ✧</span></div>
- <h2>あなたに合わせた<br>フェイシャルケアを、特別な価格で。</h2>
+ <h2>あなたに合わせた<br>フェイシャルケアを、<span class="keep-together">特別な価格で。</span></h2>
  <div class="price-grid">
   <div class="price-box">
    <div class="price-label">通常価格（1回）</div>
@@ -121,7 +125,7 @@ h2{font-family:"Yu Mincho","Hiragino Mincho ProN",serif;color:var(--rose);font-s
   <div class="step"><b>02</b><span>フェイシャルケア<br>A.MATERASを使用して丁寧にケアします。</span></div>
   <div class="step"><b>03</b><span>アフター案内<br>ご自宅でのお手入れもご案内します。</span></div>
  </div>
- <p class="center" style="margin:22px 0 0">所要時間：約30分（カウンセリング等を含む目安）</p>
+ <p class="center time-line" style="margin:22px 0 0"><span class="time-label">所要時間</span>：約30分（カウンセリング等を含む目安）</p>
 </section>
 
 <section class="card">
